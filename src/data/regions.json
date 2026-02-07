@@ -1,0 +1,69 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+    "Reception Desk": {
+        "connects_to": ["Suspected Professor's Room"],
+        "starting": true
+    },
+    "Suspected Professor's Room": {
+        "connects_to": ["Suspected Hacker's Room"],
+        "requires": "|Room Keys| AND |Pencil| AND |Tin Box|"
+    },
+    "Suspected Hacker's Room": {
+        "connects_to": ["Terrace"],
+        "requires": "|Number Pad|"
+    },
+    "Terrace": {
+        "connects_to": ["Musician's Room"],
+        "requires": "|UV Lamp|"
+    },
+    "Musician's Room": {
+        "connects_to": ["Hunter's Room"]
+    },
+    "Hunter's Room": {
+        "connects_to": ["Our Room"],
+        "requires": "|Paperclip|"
+    },
+    "Our Room": {
+        "connects_to": ["Garage"],
+        "requires": "|Knife|"
+    },
+    "Garage": {
+        "connects_to": ["Craftsman's Room", "Somewhere In The Forest"]
+    },
+    "Craftsman's Room": {
+        "connects_to": [],
+        "requires": "|Belt| AND |Hose Bend| AND |Spark Plug|"
+    },
+    "Somewhere In The Forest": {
+        "connects_to": ["Boiler House"],
+        "requires": "|Belt| AND |Hose Bend| AND |Spark Plug| AND |Belt Roller| AND |Clamp Ring| AND |Insulation Tape| AND |Fluid Cap|"
+    },
+    "Boiler House": {
+        "connects_to": ["Security Manager's Room"],
+        "requires": "|Nails| AND |Hammer| AND |Lumber|"
+    },
+    "Security Manager's Room": {
+        "connects_to": ["Priest's Room"]
+    },
+    "Priest's Room": {
+        "connects_to": ["Garden"],
+        "requires": "|Safe Key|"
+    },
+    "Garden": {
+        "connects_to": ["Hidden Basement"]
+    },
+    "Hidden Basement": {
+        "connects_to": ["Secret Basement Room"]
+    },
+    "Secret Basement Room": {
+        "connects_to": ["Clairvoyant's Room"],
+        "requires": "|Big Hammer|"
+    },
+    "Clairvoyant's Room": {
+        "connects_to": ["Roof"],
+        "requires": "|Cassette Tape| AND |Paint Remover| AND |Film| AND |Film Viewer|"
+    },
+    "Roof": {
+        "connects_to": []
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+    "data": [
+        {
+            "name": "+1 Hint",
+            "count": 5,
+            "useful": true
+        },
+        {
+            "name": "+1 Game Skip",
+            "count": 4,
+            "useful": true
+        },
+        {
+            "name": "Room Keys",
+            "progression": true
+        },
+        {
+            "name": "Pencil",
+            "progression": true
+        },
+        {
+            "name": "Tin Box",
+            "progression": true
+        },
+        {
+            "name": "Number Pad",
+            "progression": true
+        },
+        {
+            "name": "UV Lamp",
+            "progression": true
+        },
+        {
+            "name": "Paperclip",
+            "progression": true
+        },
+        {
+            "name": "Knife",
+            "progression": true
+        },
+        {
+            "name": "Belt",
+            "progression": true
+        },
+        {
+            "name": "Hose Bend",
+            "progression": true
+        },
+        {
+            "name": "Spark Plug",
+            "progression": true
+        },
+        {
+            "name": "Belt Roller",
+            "progression": true
+        },
+        {
+            "name": "Clamp Ring",
+            "progression": true
+        },
+        {
+            "name": "Insulation Tape",
+            "progression": true
+        },
+        {
+            "name": "Fluid Cap",
+            "progression": true
+        },
+        {
+            "name": "Nails",
+            "progression": true
+        },
+        {
+            "name": "Hammer",
+            "progression": true
+        },
+        {
+            "name": "Lumber",
+            "progression": true
+        },
+        {
+            "name": "Safe Key",
+            "progression": true
+        },
+        {
+            "name": "Big Hammer",
+            "progression": true
+        },
+        {
+            "name": "Cassette Tape",
+            "progression": true
+        },
+        {
+            "name": "Paint Remover",
+            "progression": true
+        },
+        {
+            "name": "Film",
+            "progression": true
+        },
+        {
+            "name": "Film Viewer",
+            "progression": true
+        }
+    ]
+}

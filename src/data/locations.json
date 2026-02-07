@@ -1,0 +1,491 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+    "data": [
+        {
+            "name": "5 Items - Reception Desk",
+            "region": "Reception Desk"
+        },
+        {
+            "name": "10 Items - Reception Desk",
+            "region": "Reception Desk"
+        },
+        {
+            "name": "15 Items - Reception Desk",
+            "region": "Reception Desk"
+        },
+        {
+            "name": "20 Items - Reception Desk",
+            "region": "Reception Desk"
+        },
+        {
+            "name": "25 Items - Reception Desk",
+            "region": "Reception Desk",
+            "requires": "|Room Keys|"
+        },
+        {
+            "name": "First Suspect And Master Key - Reception Desk",
+            "region": "Reception Desk",
+            "requires": "|Room Keys| AND |Pencil| AND |Tin Box|"
+        },
+        {
+            "name": "5 Items - Suspected Professor's Room",
+            "region": "Suspected Professor's Room"
+        },
+        {
+            "name": "10 Items - Suspected Professor's Room",
+            "region": "Suspected Professor's Room"
+        },
+        {
+            "name": "15 Items - Suspected Professor's Room",
+            "region": "Suspected Professor's Room"
+        },
+        {
+            "name": "20 Items - Suspected Professor's Room",
+            "region": "Suspected Professor's Room"
+        },
+        {
+            "name": "25 Items - Suspected Professor's Room",
+            "region": "Suspected Professor's Room"
+        },
+        {
+            "name": "30 Items - Suspected Professor's Room",
+            "region": "Suspected Professor's Room",
+            "requires": "|Number Pad|"
+        },
+        {
+            "name": "Identify Data Informant - Suspected Professor's Room",
+            "region": "Suspected Professor's Room",
+            "requires": "|Number Pad|"
+        },
+        {
+            "name": "Unlock The Room - Suspected Hacker's Room",
+            "region": "Suspected Hacker's Room"
+        },
+        {
+            "name": "5 Items - Suspected Hacker's Room",
+            "region": "Suspected Hacker's Room"
+        },
+        {
+            "name": "10 Items - Suspected Hacker's Room",
+            "region": "Suspected Hacker's Room"
+        },
+        {
+            "name": "15 Items - Suspected Hacker's Room",
+            "region": "Suspected Hacker's Room"
+        },
+        {
+            "name": "20 Items - Suspected Hacker's Room",
+            "region": "Suspected Hacker's Room"
+        },
+        {
+            "name": "25 Items - Suspected Hacker's Room",
+            "region": "Suspected Hacker's Room"
+        },
+        {
+            "name": "30 Items - Suspected Hacker's Room",
+            "region": "Suspected Hacker's Room",
+            "requires": "|UV Lamp|"
+        },
+        {
+            "name": "Access The Computer - Suspected Hacker's Room",
+            "region": "Suspected Hacker's Room",
+            "requires": "|UV Lamp|"
+        },
+        {
+            "name": "5 Items - Terrace",
+            "region": "Terrace"
+        },
+        {
+            "name": "10 Items - Terrace",
+            "region": "Terrace"
+        },
+        {
+            "name": "15 Items - Terrace",
+            "region": "Terrace"
+        },
+        {
+            "name": "20 Items - Terrace",
+            "region": "Terrace"
+        },
+        {
+            "name": "25 Items - Terrace",
+            "region": "Terrace"
+        },
+        {
+            "name": "30 Items - Terrace",
+            "region": "Terrace"
+        },
+        {
+            "name": "Photo Clue - Terrace",
+            "region": "Terrace"
+        },
+        {
+            "name": "5 Items - Musician's Room",
+            "region": "Musician's Room"
+        },
+        {
+            "name": "10 Items - Musician's Room",
+            "region": "Musician's Room"
+        },
+        {
+            "name": "15 Items - Musician's Room",
+            "region": "Musician's Room"
+        },
+        {
+            "name": "20 Items - Musician's Room",
+            "region": "Musician's Room"
+        },
+        {
+            "name": "25 Items - Musician's Room",
+            "region": "Musician's Room"
+        },
+        {
+            "name": "30 Items - Musician's Room",
+            "region": "Musician's Room",
+            "requires": "|Paperclip|"
+        },
+        {
+            "name": "Unlock The Chest - Musician's Room",
+            "region": "Musician's Room",
+            "requires": "|Paperclip|"
+        },
+        {
+            "name": "5 Items - Hunter's Room",
+            "region": "Hunter's Room"
+        },
+        {
+            "name": "10 Items - Hunter's Room",
+            "region": "Hunter's Room"
+        },
+        {
+            "name": "15 Items - Hunter's Room",
+            "region": "Hunter's Room"
+        },
+        {
+            "name": "20 Items - Hunter's Room",
+            "region": "Hunter's Room"
+        },
+        {
+            "name": "25 Items - Hunter's Room",
+            "region": "Hunter's Room"
+        },
+        {
+            "name": "30 Items - Hunter's Room",
+            "region": "Hunter's Room",
+            "requires": "|Knife|"
+        },
+        {
+            "name": "Hidden Map - Hunter's Room",
+            "region": "Hunter's Room",
+            "requires": "|Knife|"
+        },
+        {
+            "name": "5 Items - Our Room",
+            "region": "Our Room"
+        },
+        {
+            "name": "10 Items - Our Room",
+            "region": "Our Room"
+        },
+        {
+            "name": "15 Items - Our Room",
+            "region": "Our Room"
+        },
+        {
+            "name": "20 Items - Our Room",
+            "region": "Our Room"
+        },
+        {
+            "name": "25 Items - Our Room",
+            "region": "Our Room"
+        },
+        {
+            "name": "30 Items - Our Room",
+            "region": "Our Room"
+        },
+        {
+            "name": "Cologne - Our Room",
+            "region": "Our Room"
+        },
+        {
+            "name": "5 Items - Garage",
+            "region": "Garage"
+        },
+        {
+            "name": "10 Items - Garage",
+            "region": "Garage"
+        },
+        {
+            "name": "15 Items - Garage",
+            "region": "Garage"
+        },
+        {
+            "name": "20 Items - Garage",
+            "region": "Garage"
+        },
+        {
+            "name": "25 Items - Garage",
+            "region": "Garage"
+        },
+        {
+            "name": "30 Items - Garage",
+            "region": "Garage",
+            "requires": "|Belt| AND |Hose Bend| AND |Spark Plug|"
+        },
+        {
+            "name": "Repair The Car Engine - Garage",
+            "region": "Garage",
+            "requires": "|Belt| AND |Hose Bend| AND |Spark Plug| AND |Belt Roller| AND |Clamp Ring| AND |Insulation Tape| AND |Fluid Cap|"
+        },
+        {
+            "name": "Hotwire The Car - Garage",
+            "region": "Garage",
+            "requires": "|Belt| AND |Hose Bend| AND |Spark Plug| AND |Belt Roller| AND |Clamp Ring| AND |Insulation Tape| AND |Fluid Cap|"
+        },
+        {
+            "name": "5 Items - Craftsman's Room",
+            "region": "Craftsman's Room"
+        },
+        {
+            "name": "10 Items - Craftsman's Room",
+            "region": "Craftsman's Room"
+        },
+        {
+            "name": "15 Items - Craftsman's Room",
+            "region": "Craftsman's Room"
+        },
+        {
+            "name": "20 Items - Craftsman's Room",
+            "region": "Craftsman's Room",
+            "requires": "|Clamp Ring| AND |Insulation Tape|"
+        },
+        {
+            "name": "5 Items - Somewhere In The Forest",
+            "region": "Somewhere In The Forest"
+        },
+        {
+            "name": "10 Items - Somewhere In The Forest",
+            "region": "Somewhere In The Forest"
+        },
+        {
+            "name": "15 Items - Somewhere In The Forest",
+            "region": "Somewhere In The Forest"
+        },
+        {
+            "name": "20 Items - Somewhere In The Forest",
+            "region": "Somewhere In The Forest"
+        },
+        {
+            "name": "25 Items - Somewhere In The Forest",
+            "region": "Somewhere In The Forest"
+        },
+        {
+            "name": "30 Items - Somewhere In The Forest",
+            "region": "Somewhere In The Forest",
+            "requires": "|Nails| AND |Hammer| AND |Lumber|"
+        },
+        {
+            "name": "Repair The Ladder - Somewhere In The Forest",
+            "region": "Somewhere In The Forest",
+            "requires": "|Nails| AND |Hammer| AND |Lumber|"
+        },
+        {
+            "name": "5 Items - Boiler House",
+            "region": "Boiler House"
+        },
+        {
+            "name": "10 Items - Boiler House",
+            "region": "Boiler House"
+        },
+        {
+            "name": "15 Items - Boiler House",
+            "region": "Boiler House"
+        },
+        {
+            "name": "20 Items - Boiler House",
+            "region": "Boiler House"
+        },
+        {
+            "name": "25 Items - Boiler House",
+            "region": "Boiler House"
+        },
+        {
+            "name": "30 Items - Boiler House",
+            "region": "Boiler House"
+        },
+        {
+            "name": "Open The Vault - Boiler House",
+            "region": "Boiler House"
+        },
+        {
+            "name": "5 Items - Security Manager's Room",
+            "region": "Security Manager's Room"
+        },
+        {
+            "name": "10 Items - Security Manager's Room",
+            "region": "Security Manager's Room"
+        },
+        {
+            "name": "15 Items - Security Manager's Room",
+            "region": "Security Manager's Room"
+        },
+        {
+            "name": "20 Items - Security Manager's Room",
+            "region": "Security Manager's Room"
+        },
+        {
+            "name": "25 Items - Security Manager's Room",
+            "region": "Security Manager's Room"
+        },
+        {
+            "name": "30 Items - Security Manager's Room",
+            "region": "Security Manager's Room",
+            "requires": "|Safe Key|"
+        },
+        {
+            "name": "Bypass The Security System - Security Manager's Room",
+            "region": "Security Manager's Room",
+            "requires": "|Safe Key|"
+        },
+        {
+            "name": "5 Items - Priest's Room",
+            "region": "Priest's Room"
+        },
+        {
+            "name": "10 Items - Priest's Room",
+            "region": "Priest's Room"
+        },
+        {
+            "name": "15 Items - Priest's Room",
+            "region": "Priest's Room"
+        },
+        {
+            "name": "20 Items - Priest's Room",
+            "region": "Priest's Room"
+        },
+        {
+            "name": "25 Items - Priest's Room",
+            "region": "Priest's Room"
+        },
+        {
+            "name": "30 Items - Priest's Room",
+            "region": "Priest's Room"
+        },
+        {
+            "name": "Photo Clue - Priest's Room",
+            "region": "Priest's Room"
+        },
+        {
+            "name": "5 Items - Garden",
+            "region": "Garden"
+        },
+        {
+            "name": "10 Items - Garden",
+            "region": "Garden"
+        },
+        {
+            "name": "15 Items - Garden",
+            "region": "Garden"
+        },
+        {
+            "name": "20 Items - Garden",
+            "region": "Garden"
+        },
+        {
+            "name": "25 Items - Garden",
+            "region": "Garden"
+        },
+        {
+            "name": "30 Items - Garden",
+            "region": "Garden"
+        },
+        {
+            "name": "5 Items - Hidden Basement",
+            "region": "Hidden Basement"
+        },
+        {
+            "name": "10 Items - Hidden Basement",
+            "region": "Hidden Basement"
+        },
+        {
+            "name": "15 Items - Hidden Basement",
+            "region": "Hidden Basement"
+        },
+        {
+            "name": "20 Items - Hidden Basement",
+            "region": "Hidden Basement"
+        },
+        {
+            "name": "25 Items - Hidden Basement",
+            "region": "Hidden Basement"
+        },
+        {
+            "name": "30 Items - Hidden Basement",
+            "region": "Hidden Basement",
+            "requires": "|Big Hammer|"
+        },
+        {
+            "name": "Uncover The Evidence - Secret Basement Room",
+            "region": "Secret Basement Room",
+            "requires": "|Cassette Tape| AND |Paint Remover| AND |Film| AND |Film Viewer|"
+        },
+        {
+            "name": "5 Items - Clairvoyant's Room",
+            "region": "Clairvoyant's Room"
+        },
+        {
+            "name": "10 Items - Clairvoyant's Room",
+            "region": "Clairvoyant's Room"
+        },
+        {
+            "name": "15 Items - Clairvoyant's Room",
+            "region": "Clairvoyant's Room"
+        },
+        {
+            "name": "20 Items - Clairvoyant's Room",
+            "region": "Clairvoyant's Room"
+        },
+        {
+            "name": "25 Items - Clairvoyant's Room",
+            "region": "Clairvoyant's Room"
+        },
+        {
+            "name": "30 Items - Clairvoyant's Room",
+            "region": "Clairvoyant's Room"
+        },
+        {
+            "name": "Find The Secret Hiding Place - Clairvoyant's Room",
+            "region": "Clairvoyant's Room"
+        },
+        {
+            "name": "5 Items - Roof",
+            "region": "Roof"
+        },
+        {
+            "name": "10 Items - Roof",
+            "region": "Roof"
+        },
+        {
+            "name": "15 Items - Roof",
+            "region": "Roof"
+        },
+        {
+            "name": "20 Items - Roof",
+            "region": "Roof"
+        },
+        {
+            "name": "25 Items - Roof",
+            "region": "Roof"
+        },
+        {
+            "name": "30 Items - Roof",
+            "region": "Roof"
+        },
+        {
+            "name": "Find The Priest's Plan - Roof",
+            "region": "Roof",
+            "victory": true
+        }
+    ]
+}
+

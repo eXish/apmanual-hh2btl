@@ -1,0 +1,6 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+    "game": "HauntedHotelIIBelieveTheLies",
+    "creator": "eXish",
+    "filler_item_name": "Generic Hotel Object"
+}
